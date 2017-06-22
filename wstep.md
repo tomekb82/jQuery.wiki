@@ -5,3 +5,6 @@ zastosowania:
 zalety:
 - prosta w użyciu
 - działa identycznie w różnych przeglądarkach
+
+
+
