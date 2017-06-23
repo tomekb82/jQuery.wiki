@@ -32,4 +32,15 @@ $(this).css({"font-size": 20, "background-color:"green"});
 - hasClass() - sprawdzamy czy dana klasa istnieje
 - toggleClass()
 
+button.hover({
+function(){
+$(this).prevAll.andSelf().addClass();
+},
+function(){
+$(this).prevAll.andSelf().removeClass();
+}
+);
+
+sibling()
+
 
