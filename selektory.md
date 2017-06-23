@@ -8,3 +8,15 @@
 - znajdz wszystkie buttony ("<button>", "<input type='button'>")
 
         $(":button")
+
+
+- inne 
+
+        a:containt('txt')
+        ul li:eq(1)
+        ul li:even
+        p:first
+        li:has(a)
+        :header:parent(.klasa)
+
+- www: api.jquery/category/selectors
