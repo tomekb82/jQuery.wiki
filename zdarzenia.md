@@ -77,3 +77,10 @@ równoważne poniższemu
             ul.off("click", "**") - usunie tylko delegowane zdarzenia, zwyklych nie usunie
 
           
+### ręczne wywołanie zdarzeń
+
+- trigger()
+
+            $("#button").on("click", function(){
+            link.trigger("click");
+            });
