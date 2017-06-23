@@ -4,3 +4,7 @@
         $("[title]")
         $("a[href='#']")
         $("button:disabled")
+
+- znajdz wszystkie buttony ("<button>", "<input type='button'>")
+
+        $(":button")
