@@ -41,6 +41,7 @@ $(this).prevAll.andSelf().removeClass();
 }
 );
 
-sibling()
+- $(this).sibling().removeClass()
 
+- radios.eq(index).prop("checked", true)
 
