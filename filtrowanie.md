@@ -16,13 +16,15 @@ return $(elem).text().length > 100;
 
 });
 
-links.first() - zwroc pierwszy element
+- links.first() - zwroc pierwszy element
 
-links.eq(2)
+- links.eq(2) - zwroc drugi element
 
 - slice() - wycina elementy z listy
 
 - ul.children("li")
 
 
-- first(), next()
+- first(), next(), prev(), nextAll(), nextUntil()
+
+- parent(), parents(), parentsUntil(), closest()
