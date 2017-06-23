@@ -21,3 +21,4 @@ links.first() - zwroc pierwszy element
 links.eq(2)
 
 
+- slice() - wycina elementy z listy
