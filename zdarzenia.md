@@ -29,3 +29,20 @@ $(window).load(function(){
 
             $("#button").on("dblclick contextmenu", function(){
             });
+
+            $("#button").on({
+            "dblclick": function(){
+                 alert("Dwuklik");
+            },
+            "contextmenu": function(){
+                 alert("Prawy przycisk");
+            }
+            });
+
+            powyzsze można krócej - "chaining"
+
+            $("#button").on("click", fn).on("dblclick", fn2);
+
+- tylko jedno wywołanie zdarznia
+
+            $("#button").one("click", fn)'
