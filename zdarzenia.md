@@ -84,3 +84,5 @@ równoważne poniższemu
             $("#button").on("click", function(){
             link.trigger("click");
             });
+
+- 
