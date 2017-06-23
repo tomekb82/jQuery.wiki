@@ -28,3 +28,8 @@ aby sklonowac zdarzenia ustawiamy dla clone pierwszy atrybut:
 - zamknięcie paragrafów w divie; wrap()
 
         $(".mojaKlasa p").wrap("<div></div>");
+
+- umieszczenie w elementach dodatkowych tagów:wrapInner
+
+        $(".mojaKlasa ul li").wrapInner("<strong></strong>");
+
