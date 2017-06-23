@@ -46,3 +46,34 @@ $(window).load(function(){
 - tylko jedno wywołanie zdarznia
 
             $("#button").one("click", fn)'
+
+
+### usuwanie przypisanych zdarzeń
+
+            $("#button").bind("click", function(){
+            $(this).unbind("click");
+            });
+
+            $("#button").on("click", function(){
+            $(this).off("click");
+            });
+
+### delegacja zdarzen
+
+- ul musi istnieć na stronie, dodajemy dynamicznie tylko li
+
+            ul.delegate("li", "click", function(){
+             
+            });
+
+            ul.undelegate("click");
+
+równoważne poniższemu
+
+            ul.on("click", "li", function(){
+             
+            });
+
+            ul.off("click", "**") - usunie tylko delegowane zdarzenia, zwyklych nie usunie
+
+          
