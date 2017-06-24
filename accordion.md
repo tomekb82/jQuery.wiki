@@ -15,3 +15,13 @@
         text.stop().slideUp(300);
         }
 
+- ustawianie klasy aktywnego tabu
+
+       $(this).toggleClass("active" ,!isVisible);
+
+- zwijanie nieaktywnych
+
+       titles.removeClass("active");
+       texts.stop().slideUp(300);
+
+
