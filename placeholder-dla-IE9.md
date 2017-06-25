@@ -35,3 +35,24 @@
 
 - dodawanie zdarzenia czyszczenia
 
+        form.on("submit", function(){
+        fields.each(function(){
+                var field  = $this,
+                placeholder = field.attr("data-placeholder"),
+                val = field.val();
+
+                if(val === placeholder){
+                        field.val("");
+                }
+        }
+        });
+
+
+- sprawdzenie wsparcia przegladarki
+
+        if("placeholder" in doument.createElement("input"){
+                return;
+        }
+
+
+
