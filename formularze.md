@@ -52,6 +52,15 @@ lub krócej:
             form.submit();
             }else{
             e.preventDefaut();
+
             }
 
             });
+
+### serializacja pól formularza
+
+            var serialized = form.serialize();
+
+            var serialized = form.serializeArray();// tabela z obiektami(name,value)
+
+
