@@ -4,9 +4,9 @@
 
 - data(); przypisanie do elementu dowolne dane jakie chcemy, możemy zapisywac i odczytywac - jak w zmiennych lokalnych tylko, żę w obiekcie data dowolnego elementu
 
-$(this).data()
+        $(this).data()
 
-$(this).removeData()
+        $(this).removeData() - usuwa tylko date (z js), atrybut jezeli w HTML zdefiniowany wtedy zostaje (chyba ze uzyjemy remove Attr())
 
 
 ### html5
@@ -26,5 +26,7 @@ lub
         opacity: opacity
         },1000);
 
+
+WAZNE: dla data - jquery automatycznie kastuje przekazywane typy parametrow
 
 
