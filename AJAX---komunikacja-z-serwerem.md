@@ -56,3 +56,14 @@
               });
               });
               
+
+#### JSONP
+
+- wysyłanie jsonp przechodzi problem cross-domain(Access-Control-Allow-Origin)
+
+            $.ajax({
+            ...
+            dataType: "jsonp",
+            ...
+            });
+
