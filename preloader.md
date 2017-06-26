@@ -1,0 +1,1 @@
+// TODO: fajny przyklad z preloaderem
