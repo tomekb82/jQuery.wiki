@@ -11,5 +11,20 @@ $(this).removeData()
 
 ### html5
 
-img.attr["data-speed"];
+        <img ... data-speed="234" data-size="100%" >
+
+        var speed = parseInt(img.attr["data-speed"]);
+        var size = img.attr["data-size"];
+
+lub
+
+        var speed = img.data("speed");
+        var size = img.data("size ");
+
+        img.stop().animate({
+        width: size,
+        opacity: opacity
+        },1000);
+
+
 
