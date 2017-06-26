@@ -20,7 +20,7 @@ return dfd;
 
 $(document).ready(function(){
 getNumber(3000). done(function(number){
-   consol.log("Podales numer:" + number);
+   console.log("Podales numer:" + number);
 }).fail(function(){
    console.log("Nie podales numeru");
 });
@@ -28,7 +28,18 @@ getNumber(3000). done(function(number){
 });
 
 ```
+
+lub z then(sukces,blad,progress):
+
+```
+var dfd= getNumber(3000);
+dfd.then(fn1,fn2,fn3);
+
+```
+
 - obiekt deferred ma 2 metody: done(), fail()
+
+- always() - metoda ktora zawsze sie wykona
 
 - resolve() - jeżeli wszystko poszło ok
 
