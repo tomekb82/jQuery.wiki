@@ -58,5 +58,5 @@ dfd.reject
 
 - UWAGA: jezeli raz odrzucilismy obiekt deferred (dfd.reject()), to pozniej juz resolve() na nim nie zadziala
 
-- mozemy zamiast obiektu deferred zwracac promise: dfd.promise()
+- mozemy zamiast obiektu deferred zwracac promise: dfd.promise() - mamy wtedy pewnosc ze poznij nkt nie wykon resolve() lub reject() bo zwroci tedy blad
 
