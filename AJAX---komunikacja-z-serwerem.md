@@ -67,3 +67,42 @@
             ...
             });
 
+### globalna konfiguracja
+
+- wtedy w konkretnych wywołaniach nie trzeba ustawiac pewnych parametrow
+
+            $.ajaxSetup({
+             url: "",
+             cache: false,
+            });
+
+- uwaga inne polecenia dziedziczą ustawienia globalne (get, getJSON itp.)
+
+- zdarzenia: 
+
+ajaxComplete
+ajaxError
+ajaxSend
+ajaxStart
+ajaxStop
+ajaxSuccess
+
+- odpali sie gdy uruchomimy zadanie ajax - mozemy np. dodac preloader
+
+            $(document).ajaxStart(function(event, jqXHR, options){
+               var preloader = $("$preloader");
+
+                if(!preloader.length){
+                   preloader = $("<div></div", {
+                        "id": "preloader",
+                        "class": "preloader"
+                   }).appendTo("body");
+                }
+
+                $("#preloader"),fadeIn(500);
+            });
+
+            $(document).ajaxComplete(function(event, jqXHR, options){
+               $("#preloader"),fadeOut(500);
+             });
+
