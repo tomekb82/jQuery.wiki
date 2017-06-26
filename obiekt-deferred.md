@@ -56,3 +56,6 @@ dfd.reject
 - notify() - pozwala śledzic progress ( funkcji progress())
 
 
+- UWAGA: jezeli raz odrzucilismy obiekt deferred (dfd.reject()), to pozniej juz resolve() na nim nie zadziala
+
+- mozemy zamiast obiektu deferred zwracac promise: dfd.promise()
