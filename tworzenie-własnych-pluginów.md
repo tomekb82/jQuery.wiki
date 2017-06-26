@@ -1,3 +1,4 @@
+// TODO: fajny przyklad ze zmiana kolorow oraz plugin to COOKIES
 
 - rozszerzamy prototyp jquery
 
