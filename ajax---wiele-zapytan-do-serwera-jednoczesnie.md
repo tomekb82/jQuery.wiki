@@ -1,7 +1,9 @@
+```
 $.when(
  $.get(...),
  $.get(...),
  $.get(...)
-).then(functon(params){
+).then(functon(param1,param2,param3){
 ...
 });
+```
